@@ -1,0 +1,4 @@
+digit-recognizer/data/
+*.joblib
+*.keras
+__pycache__/
